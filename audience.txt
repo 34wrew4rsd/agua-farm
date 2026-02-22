@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who It’s For</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">Agua Farm</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="features.html">Features</a>
+<a href="technology.html">Technology</a>
+<a href="impact.html">Impact</a>
+<span class="toggle">Dark Mode</span>
+</nav>
+</div>
+</header>
+
+<section>
+<h2>Who Is Agua Farm For?</h2>
+
+<div class="audience-card">
+<div class="icon">🌾</div>
+<div>
+<h3>Small & Medium Farmers</h3>
+<p>Affordable AI-powered automation that increases yields and reduces water waste without requiring advanced technical expertise.</p>
+</div>
+</div>
+
+<div class="audience-card">
+<div class="icon">🏢</div>
+<div>
+<h3>Large Agricultural Enterprises</h3>
+<p>Centralized monitoring systems and predictive analytics for managing large-scale farming operations efficiently.</p>
+</div>
+</div>
+
+<div class="audience-card">
+<div class="icon">🏙️</div>
+<div>
+<h3>Urban & Indoor Farms</h3>
+<p>Smart climate-controlled environments that enable food production inside cities.</p>
+</div>
+</div>
+
+<div class="audience-card">
+<div class="icon">🌍</div>
+<div>
+<h3>Governments & Smart Cities</h3>
+<p>Strengthens food security and reduces dependency on imports through resilient smart agriculture infrastructure.</p>
+</div>
+</div>
+
+<div class="audience-card">
+<div class="icon">🤝</div>
+<div>
+<h3>NGOs & Sustainability Projects</h3>
+<p>Provides stable crop production systems in climate-affected and drought-prone regions.</p>
+</div>
+</div>
+
+<div class="audience-card">
+<div class="icon">🎓</div>
+<div>
+<h3>Research & Education Institutions</h3>
+<p>A real-world AI agriculture laboratory for innovation, experimentation, and sustainable technology development.</p>
+</div>
+</div>
+
+</section>
+
+<footer>© 2026 Agua Farm</footer>
+
+</body>
+</html>

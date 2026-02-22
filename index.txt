@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agua Farm</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">Agua Farm</div>
+<nav>
+<a href="features.html">Features</a>
+<a href="technology.html">Technology</a>
+<a href="audience.html">Who It’s For</a>
+<a href="impact.html">Impact</a>
+<span class="toggle">Dark Mode</span>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<h1>Grow Smarter. Farm Anywhere.</h1>
+<p>
+Agua Farm is a next-generation intelligent agriculture platform designed
+to solve modern farming challenges using artificial intelligence,
+automation, and environmental monitoring systems.
+It empowers farmers, governments, and organizations
+to produce food more efficiently, sustainably, and reliably,
+even in extreme climate conditions.
+</p>
+<a href="features.html" class="cta">Download App</a>
+</section>
+
+<footer>© 2026 Agua Farm</footer>
+
+</body>
+</html>

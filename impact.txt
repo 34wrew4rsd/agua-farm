@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impact</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">Agua Farm</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="features.html">Features</a>
+<a href="technology.html">Technology</a>
+<a href="audience.html">Who It’s For</a>
+<span class="toggle">Mode</span>
+</nav>
+</div>
+</header>
+
+<section>
+<h2>Global Impact</h2>
+<div class="grid">
+<div class="card"><h3>Water Conservation</h3><p>Reduces water waste significantly.</p></div>
+<div class="card"><h3>Food Security</h3><p>Enables farming in harsh climates.</p></div>
+<div class="card"><h3>Economic Growth</h3><p>Creates agri-tech job opportunities.</p></div>
+<div class="card"><h3>Climate Resilience</h3><p>Stable crop production year-round.</p></div>
+</div>
+</section>
+
+<footer>© 2026 Agua Farm</footer>
+
+</body>
+</html>
